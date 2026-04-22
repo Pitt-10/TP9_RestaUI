@@ -26,7 +26,7 @@ public class restaUI : MonoBehaviour
 
         if (resultado < 0)
         {
-            txt_resultado.text = "Error+";
+            txt_resultado.text = "Error";
         }
 
         else{
